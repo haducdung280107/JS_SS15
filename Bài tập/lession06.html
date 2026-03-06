@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tăng giảm kích thước chữ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        #text-content {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            transition: font-size 0.2s; 
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Thay đổi kích thước chữ</h2>
+
+    <button onclick="changeFontSize(2)">+</button>
+    <button onclick="changeFontSize(-2)">-</button>
+
+    <p id="text-content">
+        Đây là đoạn văn bản mẫu. Bạn có thể bấm vào nút + để làm chữ to hơn 
+        hoặc nút - để làm chữ nhỏ lại.
+    </p>
+    <script src="lession06.js"></script>
+</body>
+</html>
